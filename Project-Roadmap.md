@@ -1,6 +1,6 @@
 # Project Roadmap
 
-## Version 0.01
+## Version 0.1
 
 To release app to Mac App Store
 
@@ -11,18 +11,18 @@ Features
     * paragraph style
     * bold, italic, link
 
-## Version 0.02
+## Version 0.2
 
 Features
 * Globalization: English, Korean
 * Supporting Image
 
-## Version 0.03
+## Version 0.3
 
 Features
 * Support external contents - YouTube, Vimeo, Twitter
 
-## Version 0.04
+## Version 0.4
 
 Features
 * More text styles
