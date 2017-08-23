@@ -2,7 +2,7 @@
 
 ## Version 0.01
 
-To build initial App
+To release app to Mac App Store
 
 Features
 * Account manager
@@ -10,13 +10,11 @@ Features
   * simple text formatting
     * paragraph style
     * bold, italic, link
-* Globalization: English, Korean
 
 ## Version 0.02
 
-To release Mac App Store
-
 Features
+* Globalization: English, Korean
 * Supporting Image
 
 ## Version 0.03
